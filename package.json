@@ -7,7 +7,8 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "jserver": "json-server --watch db.json --port 3004"
   },
   "dependencies": {
     "@nuxtjs/tailwindcss": "^6.14.0",
